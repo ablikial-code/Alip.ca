@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alip | Developer & Outdoorsman</title>
+    <!-- Modern Font Import -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2e8b57;
+            --accent: #ffd700;
+            --dark: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #e0f2e9 0%, #ffffff 100%);
+            color: var(--dark);
+            min-height: 100vh;
+        }
+
+        /* Animated Header */
+        header {
+            background: var(--primary);
+            padding: 80px 20px;
+            color: white;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        /* Glassmorphism Container */
+        .main-card {
+            max-width: 700px;
+            margin: -50px auto 50px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border: 1px solid rgba(255,255,255,0.3);
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 15px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .profile-pic:hover {
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        /* Interactive Action Buttons */
+        .btn-group {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            border-radius: 50px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.8rem;
+        }
+
+        .btn-java { background: var(--dark); color: white; }
+        .btn-outdoors { background: var(--primary); color: white; }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .tagline { opacity: 0.9; font-weight: 300; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Alip.A</h1>
+    <p class="tagline">Developer • Hunter • Fisherman</p>
+</header>
+
+<main class="main-card">
+    <img src="IMG_6995.JPG" alt="Alip's Catch" class="profile-pic">
+
+    <h2>Full-Stack Adventurer</h2>
+    <p>
+        I'm diving into <strong>Java</strong> architecture and building clean web experiences.<br>
+        you'll find me tracking game or casting lines.
+    </p>
+
+    <hr style="margin: 40px 0; border: 0; border-top: 1px solid #eee;">
+
+    <h3>The Weekend Vibe</h3>
+    <p>Time is best spent outdoors or gaming with my brother. Making every weekend count. I<br>
+        this with html all by myself!</p>
+</main>
+
+<footer style="text-align: center; padding: 40px 0; font-size: 0.9rem; color: #666;">
+    &copy; 2026 <strong>Alp.Co</strong> | Built with Passion
+</footer>
+
+</body>
+</html>
